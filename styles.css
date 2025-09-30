@@ -1,0 +1,158 @@
+body {
+  background-image: url("images/copilot.png"); /* jou image pad */
+  background-size: cover;       /* volle hoogte en breedte */
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;            
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;      /* menu van bo af effens geskuif */
+}
+
+/* 📋 Menu kaart */
+.menu {
+  background-color: rgba(255, 255, 255, 0.184);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  text-align: center;
+  margin-top: 5vh;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 0.2rem;
+  font-size: 2rem;
+  color: #f4b803;
+  text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,  
+    -1px  1px 0 #000,  
+     1px  1px 0 #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.title-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.left-icon {
+  margin-right: 0.3rem;
+}
+
+.right-icon {
+  margin-left: 0.3rem;
+}
+
+.established {
+  font-style: italic;
+  color: #000000;
+  margin-top: 0.2rem;
+  margin-bottom: 0.5rem;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #f4b803;
+  margin: 1rem 0;
+}
+
+h2 {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  color: #f4b803;
+  text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,  
+    -1px  1px 0 #000,  
+     1px  1px 0 #000;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.3rem 0;
+  font-weight: bold;
+}
+
+.price {
+  font-weight: 400;
+}
+
+footer {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* Maak section icons kleiner */
+section img {
+  width: 40px;
+  height: 40px;
+  display: block;
+  margin: 0.2rem auto;
+}
+
+.item p {
+  margin: 0;
+  padding: 0;
+}
+
+section h2 {
+  margin-bottom: 0.3rem;
+  margin-top: 0rem;
+}
+
+/* 📱 Responsief vir fone */
+@media screen and (max-width: 480px) {
+  body {
+    background-size: cover;
+    min-height: 100vh;
+    align-items: flex-start;
+  }
+
+  .menu {
+    padding: 1rem;
+    width: 95%;
+    margin-top: 5vh;
+    text-align: center; /* verseker alles is gesentreer */
+  }
+
+  h1 {
+    font-size: 1.6rem;
+    gap: 0.3rem;
+    justify-content: center; /* hou icon en teks gesentreer */
+  }
+
+  .title-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  section img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .item {
+    flex-direction: column; /* maak items vertikaal op klein skerms */
+    align-items: center;
+    text-align: center;
+  }
+
+  .price {
+    margin-top: 0.2rem;
+  }
+}
+
+
+  
